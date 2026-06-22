@@ -63,8 +63,8 @@ const itemsList = [
 export default function TrainingCertifications() {
   return (
     <section id="training-certifications" className="relative py-20 overflow-hidden bg-dark-950/40">
-      <div className="absolute top-1/4 right-10 w-80 h-80 glow-blur-teal opacity-20 -z-10" />
-      <div className="absolute bottom-1/4 left-10 w-80 h-80 glow-blur-indigo opacity-15 -z-10" />
+      <div className="absolute top-1/4 right-10 w-80 h-80 bg-radial from-primary-400/5 to-transparent blur-3xl -z-10" />
+      <div className="absolute bottom-1/4 left-10 w-80 h-80 bg-radial from-secondary-400/5 to-transparent blur-3xl -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -78,7 +78,7 @@ export default function TrainingCertifications() {
           <p className="text-sm text-slate-400">
             Professional inplant training, internships, and standardized certifications.
           </p>
-          <div className="w-12 h-1 bg-gradient-to-r from-primary-500 to-secondary-500 mx-auto rounded-full" />
+          <div className="w-12 h-1 bg-gradient-to-r from-primary-400 to-secondary-400 mx-auto rounded-full" />
         </div>
 
         {/* Grid Layout */}
@@ -130,7 +130,7 @@ export default function TrainingCertifications() {
                     href={item.certPdf}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="px-4 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-primary-500 to-secondary-500 text-dark-950 hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all"
+                    className="px-4 py-1.5 rounded-lg text-xs font-semibold bg-gradient-to-r from-primary-400 to-secondary-400 text-dark-950 hover:opacity-90 hover:scale-[1.02] active:scale-[0.98] transition-all"
                   >
                     View Certificate
                   </a>

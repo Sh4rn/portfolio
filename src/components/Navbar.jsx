@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Menu, X, Terminal } from 'lucide-react';
+import { motion } from 'framer-motion';
 
 const navLinks = [
   { name: 'About', href: '#about' },
@@ -43,17 +44,19 @@ export default function Navbar() {
 
   return (
     <nav className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${
-      isScrolled ? 'glass-panel py-3 shadow-lg shadow-dark-950/10' : 'bg-transparent py-5'
+      isScrolled 
+        ? 'glass-panel py-3 shadow-lg shadow-dark-950/20' 
+        : 'bg-transparent py-5'
     }`}>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-12">
           {/* Logo */}
           <a href="#" className="flex items-center space-x-2 group">
-            <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-primary-500 to-secondary-500 flex items-center justify-center text-dark-950 font-bold group-hover:scale-105 transition-transform duration-300">
+            <div className="w-8 h-8 rounded-lg bg-gradient-to-tr from-primary-400 to-primary-500 flex items-center justify-center text-dark-950 font-bold group-hover:scale-105 transition-transform duration-300">
               <Terminal size={18} />
             </div>
-            <span className="font-display font-bold text-xl tracking-tight">
-              R S <span className="bg-gradient-to-r from-primary-400 to-secondary-400 bg-clip-text text-transparent group-hover:brightness-110 transition-all">SHARAN</span>
+            <span className="font-display font-bold text-xl tracking-tight text-white">
+              R S <span className="bg-gradient-to-r from-primary-400 to-primary-300 bg-clip-text text-transparent">SHARAN</span>
             </span>
           </a>
 
@@ -63,21 +66,27 @@ export default function Navbar() {
               <a
                 key={link.name}
                 href={link.href}
-                className={`relative px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-300 ${
+                className={`relative px-4 py-2 rounded-lg text-sm font-medium transition-colors duration-300 z-10 ${
                   activeSection === link.href
-                    ? 'text-primary-400'
+                    ? 'text-primary-400 font-semibold'
                     : 'text-slate-400 hover:text-slate-200'
                 }`}
               >
                 {link.name}
                 {activeSection === link.href && (
-                  <span className="absolute bottom-1 left-4 right-4 h-0.5 bg-gradient-to-r from-primary-400 to-secondary-400 rounded-full" />
+                  <motion.div
+                    layoutId="activeNavIndicator"
+                    className="absolute inset-0 bg-primary-400/5 border border-primary-400/20 rounded-lg -z-10"
+                    transition={{ type: 'spring', stiffness: 300, damping: 28 }}
+                  >
+                    <span className="absolute bottom-0 left-2 right-2 h-[2px] bg-primary-400 rounded-full" />
+                  </motion.div>
                 )}
               </a>
             ))}
             <a
               href="#contact"
-              className="ml-4 px-4 py-2 rounded-lg text-sm font-semibold bg-gradient-to-r from-primary-500 to-secondary-500 text-dark-950 hover:opacity-90 shadow-md hover:shadow-primary-500/10 hover:scale-[1.02] active:scale-[0.98] transition-all"
+              className="ml-4 px-4 py-2 rounded-lg text-sm font-semibold bg-primary-400 text-dark-950 hover:bg-primary-300 hover:scale-[1.02] active:scale-[0.98] transition-all"
             >
               Hire Me
             </a>
@@ -98,7 +107,7 @@ export default function Navbar() {
 
       {/* Mobile Drawer */}
       <div
-        className={`md:hidden absolute top-full left-0 w-full glass-panel border-t border-dark-700/50 shadow-2xl transition-all duration-300 ease-in-out ${
+        className={`md:hidden absolute top-full left-0 w-full bg-dark-950 border-t border-dark-700/50 shadow-2xl transition-all duration-300 ease-in-out ${
           isOpen ? 'opacity-100 translate-y-0 visible' : 'opacity-0 -translate-y-4 invisible'
         }`}
       >
@@ -110,7 +119,7 @@ export default function Navbar() {
               onClick={() => setIsOpen(false)}
               className={`block px-4 py-3 rounded-lg text-base font-medium transition-colors ${
                 activeSection === link.href
-                  ? 'bg-primary-500/10 text-primary-400 border-l-2 border-primary-500'
+                  ? 'bg-primary-400/10 text-primary-400 border-l-2 border-primary-400'
                   : 'text-slate-300 hover:bg-dark-800/50 hover:text-slate-100'
               }`}
             >
@@ -121,7 +130,7 @@ export default function Navbar() {
             <a
               href="#contact"
               onClick={() => setIsOpen(false)}
-              className="block w-full text-center px-4 py-3 rounded-lg text-base font-semibold bg-gradient-to-r from-primary-500 to-secondary-500 text-dark-950 hover:opacity-90 transition-opacity"
+              className="block w-full text-center px-4 py-3 rounded-lg text-base font-semibold bg-primary-400 text-dark-950 hover:opacity-90 transition-opacity"
             >
               Hire Me
             </a>

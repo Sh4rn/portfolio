@@ -36,7 +36,7 @@ export default function Education() {
   return (
     <section id="education" className="relative py-20 overflow-hidden bg-dark-950/40">
       {/* Background gradients */}
-      <div className="absolute bottom-10 right-10 w-96 h-96 glow-blur-indigo opacity-20 -z-10" />
+      <div className="absolute bottom-10 right-10 w-96 h-96 bg-radial from-primary-400/5 to-transparent blur-3xl -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -47,13 +47,13 @@ export default function Education() {
           <h3 className="text-3xl sm:text-4xl font-display font-bold text-white">
             Academic Background
           </h3>
-          <div className="w-12 h-1 bg-gradient-to-r from-primary-500 to-secondary-500 mx-auto rounded-full" />
+          <div className="w-12 h-1 bg-gradient-to-r from-primary-400 to-secondary-400 mx-auto rounded-full" />
         </div>
 
         {/* Timeline Layout */}
         <div className="relative max-w-3xl mx-auto">
           {/* Vertical central line for desktop */}
-          <div className="absolute left-4 md:left-1/2 top-2 bottom-2 w-0.5 bg-gradient-to-b from-primary-500/80 via-secondary-500/50 to-dark-700 md:-translate-x-1/2 -z-10" />
+          <div className="absolute left-4 md:left-1/2 top-2 bottom-2 w-0.5 bg-gradient-to-b from-primary-400/80 via-secondary-400/50 to-dark-700 md:-translate-x-1/2 -z-10" />
 
           <div className="space-y-12">
             {educationData.map((item, idx) => {
@@ -66,7 +66,7 @@ export default function Education() {
                   } items-start md:items-center justify-between`}
                 >
                   {/* Timeline dot */}
-                  <div className="absolute left-4 md:left-1/2 w-6 h-6 rounded-full bg-dark-950 border-4 border-primary-500 -translate-x-[11px] md:-translate-x-3 shadow-lg shadow-primary-500/30 flex items-center justify-center z-10">
+                  <div className="absolute left-4 md:left-1/2 w-6 h-6 rounded-full bg-dark-950 border-4 border-primary-400 -translate-x-[11px] md:-translate-x-3 shadow-lg shadow-primary-400/30 flex items-center justify-center z-10">
                     <span className="w-1.5 h-1.5 rounded-full bg-white animate-pulse" />
                   </div>
 
@@ -83,7 +83,7 @@ export default function Education() {
                   >
                     <div className="glass-card p-6 rounded-2xl relative">
                       {/* Interactive hover glowing line */}
-                      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary-500 to-secondary-500 rounded-t-2xl opacity-50" />
+                      <div className="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-primary-400 to-secondary-400 rounded-t-2xl opacity-50" />
 
                       {/* Header */}
                       <div className="flex flex-col sm:flex-row justify-between sm:items-start gap-2 mb-3">
@@ -107,7 +107,7 @@ export default function Education() {
                           <MapPin size={12} className="text-slate-500" />
                           {item.location}
                         </span>
-                        <span className="flex items-center gap-1 bg-primary-500/10 text-primary-300 px-2 py-0.5 rounded border border-primary-500/10">
+                        <span className="flex items-center gap-1 bg-primary-400/10 text-primary-300 px-2 py-0.5 rounded border border-primary-400/10">
                           <Award size={12} />
                           {item.metricType}: <strong className="font-mono text-white">{item.metricValue}</strong>
                         </span>

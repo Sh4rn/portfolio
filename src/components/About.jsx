@@ -21,7 +21,7 @@ export default function About() {
   return (
     <section id="about" className="relative py-20 overflow-hidden bg-dark-950/20">
       {/* Background radial glow */}
-      <div className="absolute top-1/2 right-0 w-80 h-80 glow-blur-indigo opacity-30 -z-10" />
+      <div className="absolute top-1/2 right-0 w-80 h-80 bg-radial from-primary-400/5 to-transparent blur-3xl -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
@@ -32,7 +32,7 @@ export default function About() {
           <h3 className="text-3xl sm:text-4xl font-display font-bold text-white">
             Get to Know Me
           </h3>
-          <div className="w-12 h-1 bg-gradient-to-r from-primary-500 to-secondary-500 mx-auto rounded-full" />
+          <div className="w-12 h-1 bg-gradient-to-r from-primary-400 to-secondary-400 mx-auto rounded-full" />
         </div>
 
         {/* Grid Details */}
@@ -70,7 +70,7 @@ export default function About() {
                 </div>
               </div>
               <div className="flex items-center space-x-3 text-slate-400">
-                <Award size={20} className="text-accent-pink shrink-0" />
+                <Award size={20} className="text-primary-400 shrink-0" />
                 <div>
                   <div className="text-[10px] uppercase font-mono text-slate-500">Focus</div>
                   <div className="text-sm font-semibold text-slate-200">Backend & Full Stack</div>
@@ -97,7 +97,7 @@ export default function About() {
                 {competencies.map((comp) => (
                   <span
                     key={comp}
-                    className="px-3 py-1.5 rounded-lg bg-dark-900 border border-white/5 text-xs font-medium text-slate-300 hover:border-secondary-500/30 hover:text-white transition-all cursor-default"
+                    className="px-3 py-1.5 rounded-lg bg-dark-900 border border-white/5 text-xs font-medium text-slate-300 hover:border-secondary-400/30 hover:text-white transition-all cursor-default"
                   >
                     {comp}
                   </span>

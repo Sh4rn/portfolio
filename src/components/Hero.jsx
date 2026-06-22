@@ -40,9 +40,9 @@ export default function Hero() {
 
   return (
     <section id="hero" className="relative min-h-screen flex items-center justify-center pt-24 pb-16 overflow-hidden">
-      {/* Background Glows */}
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 glow-blur-teal animate-glow-pulse -z-10" />
-      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 glow-blur-indigo animate-glow-pulse -z-10" />
+      {/* Subtle Background Glows */}
+      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-radial from-primary-400/10 to-transparent blur-3xl -z-10" />
+      <div className="absolute bottom-1/4 right-1/4 w-96 h-96 bg-radial from-secondary-400/10 to-transparent blur-3xl -z-10" />
       <div className="absolute inset-0 grid-overlay -z-20 opacity-30" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
@@ -52,7 +52,7 @@ export default function Hero() {
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5 }}
-            className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary-500/10 border border-primary-500/20 text-primary-400 text-xs sm:text-sm font-semibold tracking-wide"
+            className="inline-flex items-center space-x-2 px-3 py-1 rounded-full bg-primary-400/10 border border-primary-400/20 text-primary-400 text-xs sm:text-sm font-semibold tracking-wide"
           >
             <Sparkles size={14} className="animate-spin-slow text-primary-400" />
             <span>WELCOME TO MY PORTFOLIO</span>
@@ -66,13 +66,12 @@ export default function Hero() {
           >
             <h1 className="text-4xl sm:text-5xl md:text-6xl font-display font-extrabold tracking-tight text-white">
               Hi, I'm{' '}
-              <span className="bg-gradient-to-r from-primary-400 via-primary-300 to-secondary-400 bg-clip-text text-transparent">
+              <span className="bg-gradient-to-r from-primary-400 to-secondary-400 bg-clip-text text-transparent">
                 R S SHARAN
               </span>
             </h1>
 
             <div className="h-10 md:h-12 flex items-center text-xl sm:text-2xl md:text-3xl font-semibold text-slate-300">
-              {/* <span>I build robust &nbsp;</span> */}
               <span className="text-primary-400 typing-cursor font-mono border-r-2 border-primary-400 pr-1">
                 {displayText}
               </span>
@@ -96,7 +95,7 @@ export default function Hero() {
           >
             <a
               href="#projects"
-              className="group inline-flex items-center justify-center space-x-2 px-6 py-3 rounded-xl text-base font-semibold bg-gradient-to-r from-primary-500 to-secondary-500 text-dark-950 hover:opacity-95 shadow-lg shadow-primary-500/10 hover:scale-[1.02] transition-all"
+              className="group inline-flex items-center justify-center space-x-2 px-6 py-3 rounded-xl text-base font-semibold bg-gradient-to-r from-primary-400 to-secondary-400 text-dark-950 hover:opacity-95 shadow-lg shadow-primary-400/10 hover:scale-[1.02] transition-all"
             >
               <span>Explore My Work</span>
               <ArrowRight size={18} className="group-hover:translate-x-1 transition-transform" />
@@ -119,9 +118,9 @@ export default function Hero() {
           transition={{ duration: 0.8, delay: 0.2 }}
           className="lg:col-span-5 flex justify-center items-center relative"
         >
-          {/* Main Photo Frame - Circular layout */}
-          <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-full p-1.5 bg-gradient-to-tr from-primary-500 via-primary-400 to-secondary-500 shadow-2xl shadow-primary-500/10">
-            {/* Inner rounded wrapper */}
+          {/* Main Photo Frame - Circular layout with Clean Cyan Neon Ring */}
+          <div className="relative w-64 h-64 sm:w-72 sm:h-72 md:w-80 md:h-80 rounded-full p-1 bg-gradient-to-tr from-primary-400 to-secondary-400 shadow-xl shadow-primary-400/10">
+            {/* Inner rounded wrapper with fully clear image */}
             <div className="w-full h-full rounded-full overflow-hidden bg-dark-950 border-2 border-dark-900 shadow-inner">
               <img
                 src="/sharan_photo.jpg"
@@ -130,13 +129,13 @@ export default function Hero() {
               />
             </div>
 
-            {/* Glowing borders */}
-            <div className="absolute -inset-1 rounded-full bg-gradient-to-tr from-primary-500 via-primary-400 to-secondary-500 blur-sm -z-10 opacity-30 animate-pulse" />
+            {/* Glowing border ring */}
+            <div className="absolute -inset-1 rounded-full bg-gradient-to-tr from-primary-400 to-secondary-400 blur-sm -z-10 opacity-30 animate-pulse" />
           </div>
 
           {/* Floating extra visual decorations */}
-          <div className="absolute -top-6 -right-6 w-24 h-24 bg-primary-500/10 rounded-full blur-xl -z-20 animate-pulse" />
-          <div className="absolute -bottom-6 -left-6 w-28 h-28 bg-secondary-500/10 rounded-full blur-xl -z-20 animate-pulse" />
+          <div className="absolute -top-6 -right-6 w-24 h-24 bg-primary-400/10 rounded-full blur-xl -z-20 animate-pulse" />
+          <div className="absolute -bottom-6 -left-6 w-28 h-28 bg-secondary-400/10 rounded-full blur-xl -z-20 animate-pulse" />
         </motion.div>
       </div>
     </section>

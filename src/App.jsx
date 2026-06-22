@@ -4,6 +4,8 @@ import { Terminal } from 'lucide-react';
 
 // Components
 import Navbar from './components/Navbar';
+import CosmicBackground from './components/CosmicBackground';
+import WaterCursor from './components/WaterCursor';
 import Hero from './components/Hero';
 import About from './components/About';
 import Skills from './components/Skills';
@@ -72,12 +74,18 @@ export default function App() {
       </AnimatePresence>
 
       {!loading && (
-        <div className="relative min-h-screen bg-dark-950 text-slate-100 selection:bg-primary-500/30 selection:text-primary-300 overflow-x-hidden">
+        <div className="relative min-h-screen bg-transparent text-slate-100 selection:bg-primary-500/30 selection:text-primary-300 overflow-x-hidden">
           {/* Top Scroll Progress Indicator */}
           <div
             className="fixed top-0 left-0 h-[3px] bg-gradient-to-r from-primary-500 via-primary-400 to-secondary-500 z-50 transition-all duration-75"
             style={{ width: `${scrollPercent}%` }}
           />
+
+          {/* Cosmic Space Background */}
+          <CosmicBackground />
+
+          {/* Interactive water ripples and bubble cursor trails */}
+          <WaterCursor />
 
           {/* Navigation Bar */}
           <Navbar />

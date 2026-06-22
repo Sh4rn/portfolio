@@ -87,7 +87,7 @@ export default function Contact() {
 
   return (
     <section id="contact" className="relative py-20 overflow-hidden">
-      <div className="absolute bottom-10 left-10 w-96 h-96 glow-blur-teal opacity-20 -z-10" />
+      <div className="absolute bottom-10 left-10 w-96 h-96 bg-radial from-primary-400/5 to-transparent blur-3xl -z-10" />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Professional Links Subsection (Above Get In Touch) */}
@@ -102,7 +102,7 @@ export default function Contact() {
             <p className="text-sm text-slate-400 max-w-xl mx-auto">
               Explore my profiles to review my technical projects, open-source work, and competitive programming achievements.
             </p>
-            <div className="w-12 h-1 bg-gradient-to-r from-primary-500 to-secondary-500 mx-auto rounded-full" />
+            <div className="w-12 h-1 bg-gradient-to-r from-primary-400 to-secondary-400 mx-auto rounded-full" />
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-6">
@@ -147,7 +147,7 @@ export default function Contact() {
                         <Icon size={28} className="text-slate-300 transition-all duration-300" style={{ color: link.name === 'GitHub' ? undefined : link.brandColor }} />
                       </div>
                       <div>
-                        <h5 className="text-xl font-bold text-white group-hover:text-primary-300 transition-colors duration-300 flex items-center gap-1.5">
+                        <h5 className="text-xl font-bold text-white group-hover:text-primary-400 transition-colors duration-300 flex items-center gap-1.5">
                           {link.name}
                         </h5>
                         <span className="inline-flex px-2 py-0.5 rounded-full text-[9px] font-mono font-semibold bg-white/5 border border-white/5 text-slate-400 group-hover:text-white transition-colors">
@@ -187,7 +187,7 @@ export default function Contact() {
           <p className="text-sm text-slate-400">
             Have a question or opportunity? Send a message and I'll respond as soon as possible.
           </p>
-          <div className="w-12 h-1 bg-gradient-to-r from-primary-500 to-secondary-500 mx-auto rounded-full" />
+          <div className="w-12 h-1 bg-gradient-to-r from-primary-400 to-secondary-400 mx-auto rounded-full" />
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-stretch max-w-5xl mx-auto">
@@ -208,9 +208,9 @@ export default function Contact() {
               <div className="space-y-4">
                 <a
                   href="mailto:sharan4160@gmail.com"
-                  className="flex items-center gap-3.5 p-3 rounded-xl bg-dark-950/40 border border-white/5 hover:border-primary-500/30 hover:bg-dark-950 transition-all group"
+                  className="flex items-center gap-3.5 p-3 rounded-xl bg-dark-950/40 border border-white/5 hover:border-primary-400/30 hover:bg-dark-950 transition-all group"
                 >
-                  <div className="p-2 rounded-lg bg-primary-500/10 text-primary-400 group-hover:scale-110 transition-transform">
+                  <div className="p-2 rounded-lg bg-primary-400/10 text-primary-400 group-hover:scale-110 transition-transform">
                     <Mail size={18} />
                   </div>
                   <div>
@@ -220,7 +220,7 @@ export default function Contact() {
                 </a>
 
                 <div className="flex items-center gap-3.5 p-3 rounded-xl bg-dark-950/40 border border-white/5 cursor-default">
-                  <div className="p-2 rounded-lg bg-primary-500/10 text-primary-400">
+                  <div className="p-2 rounded-lg bg-primary-400/10 text-primary-400">
                     <MapPin size={18} />
                   </div>
                   <div>
@@ -253,7 +253,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     placeholder="Enter your name"
-                    className="w-full bg-dark-950 border border-white/5 focus:border-primary-500/50 focus:ring-1 focus:ring-primary-500/50 rounded-xl px-4 py-2.5 text-sm text-slate-200 outline-none transition-all placeholder:text-slate-600"
+                    className="w-full bg-dark-950 border border-white/5 focus:border-primary-400/50 focus:ring-1 focus:ring-primary-400/50 rounded-xl px-4 py-2.5 text-sm text-slate-200 outline-none transition-all placeholder:text-slate-600"
                   />
                 </div>
                 <div className="space-y-1.5">
@@ -268,7 +268,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     placeholder="Enter your email"
-                    className="w-full bg-dark-950 border border-white/5 focus:border-primary-500/50 focus:ring-1 focus:ring-primary-500/50 rounded-xl px-4 py-2.5 text-sm text-slate-200 outline-none transition-all placeholder:text-slate-600"
+                    className="w-full bg-dark-950 border border-white/5 focus:border-primary-400/50 focus:ring-1 focus:ring-primary-400/50 rounded-xl px-4 py-2.5 text-sm text-slate-200 outline-none transition-all placeholder:text-slate-600"
                   />
                 </div>
               </div>
@@ -284,7 +284,7 @@ export default function Contact() {
                   value={formData.subject}
                   onChange={handleChange}
                   placeholder="What is this about?"
-                  className="w-full bg-dark-950 border border-white/5 focus:border-primary-500/50 focus:ring-1 focus:ring-primary-500/50 rounded-xl px-4 py-2.5 text-sm text-slate-200 outline-none transition-all placeholder:text-slate-600"
+                  className="w-full bg-dark-950 border border-white/5 focus:border-primary-400/50 focus:ring-1 focus:ring-primary-400/50 rounded-xl px-4 py-2.5 text-sm text-slate-200 outline-none transition-all placeholder:text-slate-600"
                 />
               </div>
 
@@ -301,7 +301,7 @@ export default function Contact() {
                   required
                   rows="4"
                   placeholder="Hi Sharan, I'd like to talk about..."
-                  className="w-full bg-dark-950 border border-white/5 focus:border-primary-500/50 focus:ring-1 focus:ring-primary-500/50 rounded-xl px-4 py-3 text-sm text-slate-200 outline-none transition-all placeholder:text-slate-600 resize-none"
+                  className="w-full bg-dark-950 border border-white/5 focus:border-primary-400/50 focus:ring-1 focus:ring-primary-400/50 rounded-xl px-4 py-3 text-sm text-slate-200 outline-none transition-all placeholder:text-slate-600 resize-none"
                 />
               </div>
 
@@ -312,7 +312,7 @@ export default function Contact() {
                 className={`w-full py-3.5 rounded-xl text-sm font-semibold flex items-center justify-center gap-2 border transition-all ${
                   isSuccess
                     ? 'bg-green-500/10 border-green-500/30 text-green-400'
-                    : 'bg-gradient-to-r from-primary-500 to-secondary-500 border-transparent text-dark-950 hover:opacity-90 hover:scale-[1.01] active:scale-[0.99] disabled:opacity-50'
+                    : 'bg-gradient-to-r from-primary-400 to-secondary-400 border-transparent text-dark-950 hover:opacity-90 hover:scale-[1.01] active:scale-[0.99] disabled:opacity-50'
                 }`}
               >
                 {isSubmitting ? (
