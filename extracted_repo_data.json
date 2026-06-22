@@ -1,0 +1,369 @@
+{
+  "Fake-Review-opinion-Spam-Detection-System": {
+    "name": "Fake-Review-opinion-Spam-Detection-System",
+    "description": null,
+    "default_branch": "main",
+    "languages": {
+      "Python": 36431
+    },
+    "readme": "",
+    "structure": [
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System",
+        "type": "tree"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/README.md",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/__pycache__",
+        "type": "tree"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/__pycache__/admin_dashboard.cpython-313.pyc",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/__pycache__/auth.cpython-313.pyc",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/__pycache__/data_loader.cpython-313.pyc",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/__pycache__/database.cpython-313.pyc",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/__pycache__/models.cpython-313.pyc",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/__pycache__/review_engine.cpython-313.pyc",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/__pycache__/user_dashboard.cpython-313.pyc",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/admin_dashboard.py",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/auth.py",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/data_loader.py",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/database.py",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/fake_review_model.pkl",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/fake_reviews.db",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/main.py",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/models.py",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/requirements.txt",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/review_engine.py",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/reviews.csv",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/user_dashboard.py",
+        "type": "blob"
+      },
+      {
+        "path": "Fake-review-Opinion-Spam-detection-System/vectorizer.pkl",
+        "type": "blob"
+      }
+    ]
+  },
+  "Hostel-Management-System": {
+    "name": "Hostel-Management-System",
+    "description": null,
+    "default_branch": "main",
+    "languages": {
+      "Java": 139305
+    },
+    "readme": "",
+    "structure": [
+      {
+        "path": "Hostel-Management-System---Console-based",
+        "type": "tree"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/.gitignore",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/lib",
+        "type": "tree"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/lib/jcalendar-1.4.jar",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/lib/mysql-connector-j-9.5.0.jar",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/lib/sqlite-jdbc-3.42.0.0.jar",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src",
+        "type": "tree"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel",
+        "type": "tree"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/HostelManagementSystem.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/data",
+        "type": "tree"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/data/DataManager.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/data/DatabaseConfig.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/data/DatabaseManager.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui",
+        "type": "tree"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/AddStudentPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/BackgroundImagePanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/CheckLeaveStatusPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/CreatePollPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/DailyAttendanceReportPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/MainFrame.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/ManageLeaveRequestsPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/MarkAttendancePanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/ParticipateInPollsPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/RaiseComplaintPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/RequestLeavePanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/StudentFeaturesPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/StudentLoginPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/StudentNotificationsPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/ViewAllStudentsPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/ViewAttendanceRecordsPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/ViewComplaintsPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/ViewPersonalDetailsPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/ViewPollResultsPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/ViewStudentsByRoomPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/WardenFeaturesPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/WardenLoginPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/gui/WardenNotificationsPanel.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/models",
+        "type": "tree"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/models/Attendance.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/models/Complaint.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/models/LeaveRequest.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/models/Notification.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/models/Poll.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/models/Student.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/models/Vote.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/models/Warden.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/utils",
+        "type": "tree"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/hostel/utils/ConsoleUtils.java",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/resources",
+        "type": "tree"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/resources/bg.jpg",
+        "type": "blob"
+      },
+      {
+        "path": "Hostel-Management-System---Console-based/src/resources/database.properties",
+        "type": "blob"
+      }
+    ]
+  },
+  "nonformal-Calorie-Tracker": {
+    "name": "nonformal-Calorie-Tracker",
+    "description": null,
+    "default_branch": "main",
+    "languages": {},
+    "readme": "# flutterfinal\r\n\r\nA new Flutter project.\r\n\r\n## Getting Started\r\n\r\nThis project is a starting point for a Flutter application.\r\n\r\nA few resources to get you started if this is your first Flutter project:\r\n\r\n- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)\r\n- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)\r\n\r\nFor help getting started with Flutter development, view the\r\n[online documentation](https://docs.flutter.dev/), which offers tutorials,\r\nsamples, guidance on mobile development, and a full API reference.\r\n",
+    "structure": [
+      {
+        "path": ".flutter-plugins-dependencies",
+        "type": "blob"
+      },
+      {
+        "path": ".gitignore",
+        "type": "blob"
+      },
+      {
+        "path": ".metadata",
+        "type": "blob"
+      },
+      {
+        "path": "NON FORMAL FLUTTER.docx",
+        "type": "blob"
+      },
+      {
+        "path": "README.md",
+        "type": "blob"
+      },
+      {
+        "path": "analysis_options.yaml",
+        "type": "blob"
+      },
+      {
+        "path": "firebase.json",
+        "type": "blob"
+      },
+      {
+        "path": "flutterfinal.iml",
+        "type": "blob"
+      },
+      {
+        "path": "pubspec.lock",
+        "type": "blob"
+      },
+      {
+        "path": "pubspec.yaml",
+        "type": "blob"
+      }
+    ]
+  }
+}
